@@ -1,0 +1,4 @@
+gradio
+black
+autopep8
+reportlab
